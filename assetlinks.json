@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mrbose12.twa",
+        "sha256_cert_fingerprints": ["5D:05:58:12:55:E7:C5:B4:5B:00:9E:43:A8:05:BE:9D:CE:D1:AB:17:07:54:12:EA:CC:7B:92:25:ED:72:F4:38"]
+      }
+    }]
